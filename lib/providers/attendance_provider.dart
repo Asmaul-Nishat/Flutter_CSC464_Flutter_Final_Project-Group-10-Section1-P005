@@ -18,7 +18,8 @@ class AttendanceProvider {
           .add(model.toMap());
 
       print("Attendance saved successfully");
-    } catch (e) {
+    }
+    catch (e) {
       print("Save attendance error: $e");
     }
   }

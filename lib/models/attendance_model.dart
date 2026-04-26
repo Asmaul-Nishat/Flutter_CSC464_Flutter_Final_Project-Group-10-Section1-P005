@@ -9,13 +9,6 @@ class AttendanceModel {
     required this.records,
   });
 
-  Map<String, dynamic> toMap() {
-    return {
-      'date': date.toIso8601String(),
-      'records': records,
-    };
-  }
-
   factory AttendanceModel.fromMap(
       Map<String, dynamic> map, String courseId) {
     return AttendanceModel(
@@ -24,4 +17,12 @@ class AttendanceModel {
       records: Map<String, String>.from(map['records']),
     );
   }
+
+  Map<String, dynamic> toMap() {
+    return {
+      'date': date.toIso8601String(),
+      'records': records,
+    };
+  }
+
 }

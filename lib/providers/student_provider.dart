@@ -1,8 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import '../models/student_model.dart';
 
-class StudentProvider extends ChangeNotifier {
+class StudentProvider{
   final FirebaseFirestore _firestore = FirebaseFirestore.instance;
 
 
@@ -39,7 +38,8 @@ class StudentProvider extends ChangeNotifier {
       });
 
       print("Student added");
-    } catch (e) {
+    }
+    catch (e) {
       print("Error adding student: $e");
     }
   }
@@ -71,7 +71,8 @@ class StudentProvider extends ChangeNotifier {
           .collection('students')
           .doc(docId)
           .delete();
-    } catch (e) {
+    }
+    catch (e) {
       print("Error deleting student: $e");
     }
   }
